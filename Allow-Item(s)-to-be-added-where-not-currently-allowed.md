@@ -1,6 +1,6 @@
 # Overview
 
-When editing a contribution it is possible to add a new line item. But there has been no way to create a line item when creating a new contribution. This issue is about adding the ability to add arbitrary line items on New Contribution.
+When editing a price set contribution that has not had all of its fields used it is possible to add a new line item. But there has been no way to create a line item when creating a new contribution or when editing quick config contributions or when editing contributions that have all price set fields used. This issue allows users to add arbitrary line items in these contexts.
 
 # Current UI
 
@@ -30,8 +30,25 @@ Similarly, for a contribution created via Quick Config, we will add this option:
 ![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Edit%20Quick%20Config%20Contrib.png)
 
 And for a contribution that has all of the fields in its price set used, the Add item(s) option continues to show:
-![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-49-33.png)
+![Add New Line Item](![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-49-33.png))
+
+In all of these cases, the Add Item form will appear similar to what appears when Quick Config contributions are used to bring up the Edit Item form:
+![Add New Line Item](![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Item.png)
+
 
 # Proposed Data
 
-It is possible to use the current schema to implement this new functionality. Some price set tables will get additional entries each time a contribution starts to use a line item that is not from an existing price set or quick config. This will allow the contributions to be edited and existing functionality for receipts to work properly.
+It is possible to use the current schema to implement this new functionality. 
+
+# Testing
+
+Test the following:
+1. Use links everywhere defined to create new items.
+2. Verify the receipt messages.
+3. Edit the items and check the contribution is valid and that receipt is valid for 
+    1. New contributions
+    2. New item on Quick Config contributions
+    3. New item on price set contributions without all price set fields used
+    4. New item on price set contributions with all price set fields used
+    5. New item on price set contributions with all price set fields used then one set to qty=0.
+4. Create unit tests as appropriate.
