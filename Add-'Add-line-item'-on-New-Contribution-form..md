@@ -9,7 +9,10 @@ Currently it is not possible to add items to contributions that were created via
 For example, for a price set with three items like this:
 ![priceset with 3 fields](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_12-59-47.png)
 
-If a contribution is created that uses two of them, when editing it there will be an option to add a line item of the third, but this is the only option:
+Suppose a contribution is created that uses two of them:
+![priceset with 3 fields](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_14-51-54.png)
+
+Then when editing it there will be an option to add a line item of the third, but this is the only option:
 ![Add item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-02-00.png)
 
 ## Current Data
