@@ -32,4 +32,6 @@ Similarly, for a contribution created via Quick Config, we will add this option:
 And for a contribution that has all of the fields in its price set used, the Add item(s) option continues to show:
 ![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-49-33.png)
 
+# Proposed Data
 
+It is possible to use the current schema to implement this new functionality. Some price set tables will get additional entries each time a contribution starts to use a line item that is not from an existing price set or quick config. This will allow the contributions to be edited and existing functionality for receipts to work properly.
