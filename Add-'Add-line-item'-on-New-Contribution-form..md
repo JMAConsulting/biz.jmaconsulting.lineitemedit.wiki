@@ -27,7 +27,7 @@ On the New Contribution form, whether opened from menu or for a specific contact
 ![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Line%20Item%20New%20Contribution.png)
 
 Similarly, for a contribution created via Quick Config, we will add this option:
-![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Edit%20Quick%20Config%20Contrib.png.png)
+![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Edit%20Quick%20Config%20Contrib.png)
 
 And for a contribution that has all of the fields in its price set used, the Add item(s) option continues to show:
 ![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-49-33.png)
