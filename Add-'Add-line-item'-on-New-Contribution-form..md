@@ -23,6 +23,13 @@ Also recall that all quick config price sets use a single hidden placeholder pri
 
 # Proposed UI
 
-On the New Contribution form, whether opened from menu or for a specific contact, we want to allow Adding item(s) in place of specifying a Total Amount or choosing a pre-existing price set:
+On the New Contribution form, whether opened from menu or for a specific contact, we want to allow Adding item(s) in addition to specifying a Total Amount or choosing a pre-existing price set:
 ![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Line%20Item%20New%20Contribution.png)
+
+Similarly, for a contribution created via Quick Config, we will add this option:
+![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Edit%20Quick%20Config%20Contrib.png.png)
+
+And for a contribution that has all of the fields in its price set used, the Add item(s) option continues to show:
+![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-49-33.png)
+
 
