@@ -32,13 +32,14 @@ Similarly, for a contribution created via Quick Config, we will add this option:
 And for a contribution that has all of the fields in its price set used, the Add item(s) option continues to show:
 ![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-49-33.png)
 
-In all of these cases, the Add Item form will appear similar to what appears when Quick Config contributions are used to bring up the Edit Item form:
-![Add New Line Item](![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Item.png)
+In all of these cases, the Add Item link will add rows allowing new items to be specified, as follows:
+![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Item.png)
 
 
 # Proposed Data
 
-It is possible to use the current schema to implement this new functionality. 
+It is possible to use the current schema to implement this new functionality. However, as each line item needs a unique price field, the extension will need create appropriate entries in that table. While it is possible to create a new price field every time a new ad hoc line item is added (we did this on a custom build for one client on a budget), we recommend building on the pattern used for quick config of contribution amounts and memberships. In both cases, a special price field is used that is not exposed for editing through the Price Fields configuration screens. Balancing ease of implementation against likely use cases, we propose to add 25 hidden price fields. This will allow up to 25 line items to be added to a contribution before an error message is displayed saying "The maximum number of line items has been reached." (Would a different number like 15 or 50 be more appropriate? We don't feel like coding the ability to extend this indefinitely.) Tech savvy administrators will be able to increase this number by inserting records into the database.
+
 
 # Testing
 
