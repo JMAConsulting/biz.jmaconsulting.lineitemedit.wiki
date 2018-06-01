@@ -35,13 +35,26 @@ And for a contribution created with a complex price set used, the Add item(s) op
 In all of these cases, the Add Item link will add rows allowing new items to be specified, as follows:
 ![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20item%20inline.png)
 
-
 # Proposed Data
 
 It is possible to use the current schema to implement this new functionality. However, as each contribution has to use one price set, and each line item needs a unique price field / price field value combination from that priceset, the extension will need to create appropriate entries in the price field and price field value tables. 
 
-While it is possible to create a new price field every time a new ad hoc line item is added (we did this on a custom build for one client on a budget), we recommend building on the pattern used for quick config of contribution amounts and memberships. In both cases, a special price field is used that is not exposed for editing through the Price Fields configuration screens. Balancing ease of implementation against likely use cases, we propose to add 25 hidden price fields. This will allow up to 25 line items to be added to a contribution before an error message is displayed saying "The maximum number of line items has been reached." (Would a different number like 15 or 50 be more appropriate? We don't feel like coding the ability to extend this indefinitely.) Tech savvy administrators will be able to increase this number by inserting records into the database.
+The UI as we saw above for adding this is as follows: When displaying price fields / price field values in the select widget for adding an item, in addition to allowing selection of unused price fields, always provide an additional option: 'Create new item'. If it is selected, the extension will create a new price field and price field value record as follows:
 
+1. Default values for new price_field record: 
+   1. set price_set_id to whatever is the priceset associated with the contribution being edited
+   1. label: 'Additional Line Item' & number of price fields in the priceset + 1
+   1. html_type: Text
+   1. is_enter_qty: 1
+   1. weight: (largest pf.weight in ps) + 1
+   1. name: additional_line_item (we should likely fix core to make this unique, and then use algorithm for that to generate this unique name)
+1. Default values for new price_field_value record:
+   1. price_field_id: newly created PF record above
+   1. label: 'Additional Contribution Amount'
+   1. (for rest, follow what happens when a new price field is defined via browser)
+   1. name: again, this should be unique but isn't.
+
+A slight downside to this approach is that the newly added price field and price field value will then be visible when adding items to other contributions that use this price set. It will also be visible when adding contributions in the backend using the price set. However, it will not be displayed in frontend forms.
 
 # Testing
 
