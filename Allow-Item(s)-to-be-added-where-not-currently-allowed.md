@@ -24,7 +24,7 @@ Also recall that all quick config price sets for contributions use a single hidd
 # Proposed UI
 
 On the New Contribution form, whether opened from menu or for a specific contact, we want to allow Adding item(s) in addition to specifying a Total Amount or choosing a pre-existing price set:
-![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Line%20Item%20New%20Contribution.png)
+![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Line%20Item%20New%20Contribution.png) 
 
 Similarly, for a contribution created via Quick Config, we will add this option:
 ![Add New Line Item](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Edit%20Quick%20Config%20Contrib.png)
