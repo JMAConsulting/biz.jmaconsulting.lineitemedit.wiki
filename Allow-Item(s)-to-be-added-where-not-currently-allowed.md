@@ -33,7 +33,7 @@ And for a contribution that has all of the fields in its price set used, the Add
 ![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/2018-05-22_15-49-33.png)
 
 In all of these cases, the Add Item link will add rows allowing new items to be specified, as follows:
-![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20Item.png)
+![Add Item form](https://raw.githubusercontent.com/wiki/JMAConsulting/biz.jmaconsulting.lineitemedit/Add%20item%20inline.png)
 
 
 # Proposed Data
